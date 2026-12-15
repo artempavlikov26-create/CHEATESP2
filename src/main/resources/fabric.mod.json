@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "chestesp",
+  "version": "1.0.0",
+  "name": "Chest ESP",
+  "description": "Red chest highlight through walls. Key J toggles.",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.chestesp.ChestEsp"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
